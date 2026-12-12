@@ -46,3 +46,5 @@ next-env.d.ts
 # velite files
 .velite
 config.bat
+.env
+.env.*
